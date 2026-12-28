@@ -8,7 +8,7 @@ header-includes: \usepackage[all]{xy}
 header-includes: \setcounter{secnumdepth}{2}
 ...
 
-This builds upon "Projective Geometry" (<http://piware.de/docs/projective-geometry.pdf>)
+This builds upon "Projective Geometry" (<http://piware.de/docs/science/math/projective-geometry.pdf>)
 which defines points, lines, the null conic, the introduction of metrical
 structure, the dot product, and perpendicularity.
 
